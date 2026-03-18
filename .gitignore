@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+*.zip
+*.pt
+*.bin
+*.wav
+
+# ADD THESE 👇
+dataset/
+audio_dataset/
+audio_dataset_asvspoof/
+FakeAVCeleb_v1.2/
+real_data_collection_dataset/
